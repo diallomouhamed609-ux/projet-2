@@ -1,0 +1,54 @@
+body{
+    justify-content: center;
+    align-items: center;
+}
+
+.div-principal{
+    display:block;
+    justify-content: center;
+    align-items: center;
+    margin-left: 400px;
+    margin-right: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+    font-weight: bold;
+    font-size: 50px;
+
+}
+
+h2 {
+    text-align: center;
+    color: brown;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+
+.section1{
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+.image{
+    justify-content: center;
+    align-items: center;
+    display: block;
+}
+
+a{
+    background-color: brown;
+    color: #ddd;
+    text-decoration: none;
+    padding: 20px 180px;
+    margin:20px 15px;
+    width: 200px;
+    text-align: center;
+
+
+}
+
+
